@@ -5,7 +5,7 @@ description: Quickly scaffolds new Microsoft 365 Copilot declarative agent (M365
 
 # M365 Agent Scaffolder
 
-## ⛔ STOP - READ THIS FIRST ⛔
+## STOP - READ THIS FIRST
 
 ### THE ONLY VALID COMMAND
 
@@ -17,7 +17,7 @@ npx -p @microsoft/m365agentstoolkit-cli@latest atk new -n <project-name> -c decl
 
 ### FORBIDDEN COMMANDS - THESE DO NOT EXIST
 
-| ❌ INVALID COMMAND | WHY IT FAILS |
+| INVALID COMMAND | WHY IT FAILS |
 |-------------------|--------------|
 | `atk init` | DOES NOT EXIST - there is no init command |
 | `atk init --template` | DOES NOT EXIST - there is no init command or --template flag |
@@ -35,17 +35,17 @@ npx -p @microsoft/m365agentstoolkit-cli@latest atk new -n <project-name> -c decl
 npx -p @microsoft/m365agentstoolkit-cli@latest atk new -n my-agent -c declarative-agent -with-plugin type-spec -i false
 ```
 
-❌ **WRONG (DO NOT USE):**
+**WRONG (DO NOT USE):**
 ```bash
 atk init my-agent --template declarative-copilot
 ```
 
-❌ **WRONG (DO NOT USE):**
+**WRONG (DO NOT USE):**
 ```bash
 atk init my-agent --template m365-agent
 ```
 
-❌ **WRONG (DO NOT USE):**
+**WRONG (DO NOT USE):**
 ```bash
 atk create my-agent
 ```
@@ -103,7 +103,7 @@ Follow these exact steps when creating a new M365 Copilot agent project:
   - If ONLY hidden folders exist, treat the directory as empty
 - If directory is NOT empty (has non-hidden files/folders), ERROR OUT with message:
   ```
-  ❌ Error: Current directory is not empty!
+  Error: Current directory is not empty!
 
   This skill requires an empty directory to scaffold a new M365 Copilot agent project.
   Please navigate to an empty directory or create a new one first.
@@ -124,37 +124,11 @@ What would you like to name your M365 Copilot agent project?
 
 ### Step 3: Run ATK CLI Command and Move Files to Current Directory
 
-**Action:** Execute the scaffolding command, then move files from the ATK-created subfolder to the current directory.
-
-## ⛔ COMMAND REMINDER - COPY EXACTLY ⛔
+**Action:** Execute the scaffolding command from [THE ONLY VALID COMMAND](#the-only-valid-command) above, then move files from the ATK-created subfolder to the current directory.
 
 **Commands to execute sequentially:**
 
-1. **Create the project (COPY THIS EXACT COMMAND):**
-
-```bash
-npx -p @microsoft/m365agentstoolkit-cli@latest atk new -n <project-name> -c declarative-agent -with-plugin type-spec -i false
-```
-
-**BEFORE YOU RUN ANY COMMAND, VERIFY:**
-- ✅ Command starts with `npx -p @microsoft/m365agentstoolkit-cli@latest`
-- ✅ Command uses `atk new` (NOT `atk init`, NOT `atk create`)
-- ✅ Command has `-c declarative-agent` (NOT `--template`)
-- ✅ Command has `-with-plugin type-spec`
-- ✅ Command has `-i false`
-
-**IF YOUR COMMAND LOOKS LIKE ANY OF THESE, STOP - IT IS WRONG:**
-- ❌ `atk init ...` → WRONG, use `atk new`
-- ❌ `--template ...` → WRONG, use `-c declarative-agent`
-- ❌ Missing `npx -p @microsoft/m365agentstoolkit-cli@latest` → WRONG
-
-**Parameters:**
-- `-n <project-name>`: The project name provided by the user (ONLY parameter to customize)
-- `-c declarative-agent`: Create a declarative agent (REQUIRED - do not change)
-- `-with-plugin type-spec`: Include TypeSpec plugin scaffolding (REQUIRED - do not change)
-- `-i false`: Non-interactive mode (REQUIRED - do not change)
-
-**Note:** ATK will create a subfolder named `<project-name>` with all project files.
+1. **Create the project** using the exact command from the top of this document, replacing `<project-name>` with the user's project name.
 
 2. **Move all files from the subfolder to current directory:**
 ```bash
@@ -177,11 +151,11 @@ rmdir <project-name>
 
 **Message template:**
 ```
-✅ Project created in current directory: <absolute-current-directory-path>
+Project created in current directory: <absolute-current-directory-path>
 
 Your empty M365 Copilot agent project structure is ready.
 
-🎯 Continuing with the m365-agent-developer skill to help you design and implement your agent...
+Continuing with the m365-agent-developer skill to help you design and implement your agent...
 ```
 
 **Then immediately invoke m365-agent-developer skill:**
@@ -198,3 +172,7 @@ For detailed examples of how to use this skill, see the [Examples Reference](ref
 ## Best Practices
 
 For detailed best practices when scaffolding M365 Copilot agent projects, see the [Best Practices Reference](references/best-practices.md).
+
+## Acceptance Criteria
+
+For CORRECT / INCORRECT patterns for scaffolding validation, see the [Acceptance Criteria Reference](references/acceptance-criteria.md).

@@ -39,24 +39,8 @@ Follow these best practices when scaffolding new M365 Copilot agent projects.
 
 ## Command Execution
 
-🚨 **CRITICAL: EXACT COMMAND REQUIRED** 🚨
+Refer to the **THE ONLY VALID COMMAND** section in [SKILL.md](../SKILL.md) for the exact command format and forbidden commands.
 
-- **Use ONLY This Exact Command:**
-  ```bash
-  npx -p @microsoft/m365agentstoolkit-cli@latest atk new -n <project-name> -c declarative-agent -with-plugin type-spec -i false
-  ```
-- **NEVER Use These Commands (THEY DO NOT EXIST):**
-  - ❌ `atk init` - DOES NOT EXIST
-  - ❌ `atk create` - DOES NOT EXIST
-  - ❌ `atk scaffold` - DOES NOT EXIST
-  - ❌ Any command with `--template` flag - NOT VALID
-- **Always Use Full ATK CLI Command:** Never abbreviate or use shortcuts
-  - Full command: `npx -p @microsoft/m365agentstoolkit-cli@latest atk new`
-  - Ensures latest version is used
-  - Prevents version compatibility issues
-- **Non-Interactive Mode:** Always use `-i false` parameter
-  - Prevents unexpected prompts
-  - Ensures consistent, predictable behavior
 - **Move Files After ATK Creation:** After ATK creates the subfolder:
   - Use `mv <project-name>/* <project-name>/.* . 2>/dev/null || true` to move all files
   - This moves both regular and hidden files (like .gitignore)

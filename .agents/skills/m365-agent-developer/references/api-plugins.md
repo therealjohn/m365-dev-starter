@@ -16,23 +16,7 @@ Use API plugins (actions) when the agent needs to:
 
 ## API Plugin vs Capabilities Decision Tree
 
-```
-Need external API?
-  Yes → Create API Plugin Action
-  No → Use built-in Capability
-    ↓
-Need real-time transactional data?
-  Yes → API Plugin
-  No → Capability (SharePoint, Connectors)
-    ↓
-Need CRUD operations?
-  Yes → API Plugin
-  No → Capability
-    ↓
-Need to modify state?
-  Yes → API Plugin
-  No → Capability
-```
+See the decision tree in [patterns-and-frameworks.md](patterns-and-frameworks.md#capability-vs-action-decision-tree) for guidance on when to use an API plugin vs a built-in capability.
 
 ## Authentication for API Plugins
 

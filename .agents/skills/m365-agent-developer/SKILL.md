@@ -1,17 +1,16 @@
 ---
 name: m365-agent-developer
-description: Designs, implements, and deploys Microsoft 365 Copilot agents using TypeSpec and ATK CLI. Provides architectural guidance, capability configuration, security patterns, and lifecycle management. Use when developing M365 Copilot agents, working with TypeSpec, or managing agent deployments. For creating new projects, use the m365-agent-scaffolder skill.
+description: |
+  Designs, implements, and deploys Microsoft 365 Copilot agents using TypeSpec and ATK CLI. Provides architectural guidance, capability configuration, security patterns, and lifecycle management. Use when developing M365 Copilot agents, working with TypeSpec, or managing agent deployments. For creating new projects, use the m365-agent-scaffolder skill. Triggers: "implement agent", "TypeSpec agent", "deploy agent", "atk provision", "agent capabilities", "agent instructions", "API plugin", "conversation starters", "M365 Copilot development".
 ---
 
 # M365 Agent Developer
 
 This comprehensive skill provides expert guidance on the Microsoft 365 Copilot agent development lifecycle: from architectural design through TypeSpec implementation to deployment and publishing using the Agents Toolkit (ATK) CLI.
 
-⚠️ **For creating new projects, use the m365-agent-scaffolder skill first** ⚠️
-
-🚨 **CRITICAL DEPLOYMENT RULE** 🚨
+**For creating new projects, use the m365-agent-scaffolder skill first**
+**CRITICAL DEPLOYMENT RULE**
 When using this skill to make edits to an agent, you MUST ALWAYS deploy the agent using `atk provision` before returning to the user. This ensures changes are immediately reflected in M365 Copilot. Never return to the user with undeployed changes.
-
 ---
 
 ## When to Use This Skill
@@ -41,6 +40,7 @@ Do NOT use this skill for creating new empty projects - use the `m365-agent-scaf
 - **[Common Pitfalls](references/common-pitfalls.md)** - Anti-patterns and solutions in M365 Copilot agent development
 - **[Best Practices](references/best-practices.md)** - Comprehensive best practices for security, performance, testing, and more
 - **[Examples](references/examples.md)** - Common workflow examples and scripts
+- **[Acceptance Criteria](references/acceptance-criteria.md)** - CORRECT / INCORRECT patterns for validating agent implementations
 
 ---
 
